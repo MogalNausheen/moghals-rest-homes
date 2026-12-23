@@ -192,6 +192,20 @@ Five review activities were performed:
 
 Code0 was used for code reviews and recommendations. The improvements were implemented and tested separately.
 
+## Screenshots
+
+### Homepage
+![Moghals Rest Homes Homepage](screenshots/homepage.png)
+
+### Booking Enquiry Form
+![Booking Enquiry Form](screenshots/enquiryform.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/adminpanel.png)
+
+### Booking Status Management
+![Admin Booking Status](screenshots/adminbookingstatus.png)
+
 ## Testing
 
 The following functionality was manually tested:
